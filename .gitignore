@@ -1,2 +1,9 @@
 __pycache__/
 node_modules/
+.venv/
+dist/
+.env
+*.pyc
+.pytest_cache/
+backend/data/
+*.egg-info/
